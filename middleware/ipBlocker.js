@@ -1,6 +1,5 @@
 const bannedIPs = new Set([
     // Add default banned IPs here, e.g. "192.168.0.1"
-    "185.183.104.67"
 ]);    
 
 function isBanned(ip) {
